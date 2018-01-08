@@ -5,3 +5,4 @@ bower_components/
 .tmp/
 server/.env
 server/node_modules
+config.bat
